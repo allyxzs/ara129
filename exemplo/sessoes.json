@@ -1,0 +1,11 @@
+{
+  "sessoes": [
+    { "tarefa": "Relatório trimestral", "focoMin": 50,
+      "distracoes": [ { "tipo": "celular", "minutos": 4 }, { "tipo": "aba nova", "minutos": 3 } ] },
+    { "tarefa": "Estudar inglês", "focoMin": 25,
+      "distracoes": [ { "tipo": "barulho", "minutos": 2 } ] },
+    { "tarefa": "Código do projeto", "focoMin": 90,
+      "distracoes": [ { "tipo": "celular", "minutos": 6 }, { "tipo": "pessoas", "minutos": 5 }, { "tipo": "celular", "minutos": 3 } ] },
+    { "tarefa": "Leitura profunda", "focoMin": 40, "distracoes": [] }
+  ]
+}
