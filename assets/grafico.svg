@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="880" height="420" rx="24" fill="#050705"/>
+<text x="48" y="46" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#f2ffe0">ARA 129 · Foco efetivo por sessão</text>
+<line x1="48" y1="340" x2="832" y2="340" stroke="#2a331f" stroke-width="2"/>
+<rect x="90" y="211" width="120" height="129" rx="10" fill="#b6ff2e"/>
+<rect x="90" y="190" width="120" height="21" rx="10" fill="#ff4d6d"/>
+<text x="150" y="178" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#b6ff2e">43 min</text>
+<text x="150" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#c9d6b8">Relatório trimestral</text>
+<rect x="280" y="271" width="120" height="69" rx="10" fill="#b6ff2e"/>
+<rect x="280" y="265" width="120" height="6" rx="10" fill="#ff4d6d"/>
+<text x="340" y="253" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#b6ff2e">23 min</text>
+<text x="340" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#c9d6b8">Estudar inglês</text>
+<rect x="470" y="112" width="120" height="228" rx="10" fill="#b6ff2e"/>
+<rect x="470" y="70" width="120" height="42" rx="10" fill="#ff4d6d"/>
+<text x="530" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#b6ff2e">76 min</text>
+<text x="530" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#c9d6b8">Código do projeto</text>
+<rect x="660" y="220" width="120" height="120" rx="10" fill="#b6ff2e"/>
+<rect x="660" y="220" width="120" height="0" rx="10" fill="#ff4d6d"/>
+<text x="720" y="208" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold" fill="#b6ff2e">40 min</text>
+<text x="720" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#c9d6b8">Leitura profunda</text>
+<rect x="48" y="386" width="16" height="16" rx="4" fill="#b6ff2e"/>
+<text x="72" y="399" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#c9d6b8">foco efetivo</text>
+<rect x="200" y="386" width="16" height="16" rx="4" fill="#ff4d6d"/>
+<text x="224" y="399" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#c9d6b8">distraído</text>
+</svg>
